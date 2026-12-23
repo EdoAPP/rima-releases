@@ -1,2 +1,2 @@
-# capture-releases
-Downloads and updates for Capture for Mac
+# rima-releases
+Downloads and updates for Rima for Mac
